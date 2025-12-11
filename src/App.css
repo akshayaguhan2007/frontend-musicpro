@@ -9,10 +9,9 @@ body {
   font-family: 'Arial', sans-serif;
   line-height: 1.6;
   color: #333;
-
-  background-image: url("./assets/header.png"); /* adjust path */
+  background-image: url("./assets/bvm.png"); /* adjust path */
   background-repeat: no-repeat;   /* stop repeating */
-  background-size: auto;          /* keep original size */
+  background-size: 700px;          /* keep original size */
   background-position: right bottom; /* place in right corner */
   background-attachment: scroll;  /* optional */
 }
@@ -98,7 +97,7 @@ background: linear-gradient(to bottom, #f32170,#cf23cf, #8a0c6f);
   flex-wrap: wrap;
   width: 600px;  
   height: 20px;
-  margin-top: 20px;
+  margin-top: 18px;
   margin-left: 400px;
   border: 1px;
 }
@@ -147,6 +146,7 @@ background: linear-gradient(to bottom, #f32170,#cf23cf, #8a0c6f);
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 1rem;
+  margin-top: 10px;
   margin-bottom: 2rem;
 }
 .page-nav {
