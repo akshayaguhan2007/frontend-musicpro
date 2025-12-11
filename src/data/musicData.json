@@ -1,0 +1,25 @@
+{
+  "tracks": [
+    { "id": 1, "title": "Blinding Lights", "artist": "The Weeknd", "duration": "3:20", "isFavorite": true },
+    { "id": 2, "title": "Shape of You", "artist": "Ed Sheeran", "duration": "3:53", "isFavorite": false },
+    { "id": 3, "title": "Bohemian Rhapsody", "artist": "Queen", "duration": "5:55", "isFavorite": true },
+    { "id": 4, "title": "Someone Like You", "artist": "Adele", "duration": "4:45", "isFavorite": true },
+    { "id": 5, "title": "Uptown Funk", "artist": "Mark Ronson ft. Bruno Mars", "duration": "4:30", "isFavorite": false },
+    { "id": 6, "title": "Rolling in the Deep", "artist": "Adele", "duration": "3:48", "isFavorite": true },
+    { "id": 7, "title": "Bad Guy", "artist": "Billie Eilish", "duration": "3:14", "isFavorite": false },
+    { "id": 8, "title": "Perfect", "artist": "Ed Sheeran", "duration": "4:23", "isFavorite": true }
+  ],
+  "playlists": [
+    { "id": 1, "name": "My Favorites", "trackCount": 15 },
+    { "id": 2, "name": "Workout Mix", "trackCount": 25 },
+    { "id": 3, "name": "Chill Vibes", "trackCount": 18 },
+    { "id": 4, "name": "Road Trip", "trackCount": 32 }
+  ],
+  "recentlyPlayed": [
+    { "id": 1, "title": "Blinding Lights", "artist": "The Weeknd", "playedAt": "2024-01-15T10:30:00Z" },
+    { "id": 3, "title": "Bohemian Rhapsody", "artist": "Queen", "playedAt": "2024-01-15T09:15:00Z" },
+    { "id": 6, "title": "Rolling in the Deep", "artist": "Adele", "playedAt": "2024-01-14T22:30:00Z" },
+    { "id": 2, "title": "Shape of You", "artist": "Ed Sheeran", "playedAt": "2024-01-14T21:15:00Z" },
+    { "id": 8, "title": "Perfect", "artist": "Ed Sheeran", "playedAt": "2024-01-14T20:15:00Z" }
+  ]
+}

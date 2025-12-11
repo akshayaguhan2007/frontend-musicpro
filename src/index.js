@@ -8,6 +8,7 @@ import Home from "./Pages/Home";
 import About from "./Pages/About";
 import Search from "./Pages/Search";
 import Cart from "./Pages/Cart";
+import Profile from "./Pages/Profile";
 // just to create url and on which url which page should displayed
 const routerVariables = createBrowserRouter([
   {
@@ -34,6 +35,10 @@ const routerVariables = createBrowserRouter([
         path: "*",
         element: <h1>Page not found Please check your URL</h1>,
       },
+            {
+        path: "/profile",
+        element: <Profile></Profile>,
+      }
     ],
   },
 ]);
