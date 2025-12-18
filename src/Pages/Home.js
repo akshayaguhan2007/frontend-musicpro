@@ -1,7 +1,25 @@
 import React, { useState, useEffect } from 'react';
+import { useNavigate } from 'react-router-dom';
 
 function Home() {
+  const navigate = useNavigate();
   const [data, setData] = useState([]);
+
+  
+  const sliderImages = [
+    "—Pngtree—a vibrant intricately designed violin_20766121.png",
+    "—Pngtree—abstract music butterfly musical instrument_6593126.png",
+    "—Pngtree—abstract music butterfly musical instrument_6593129.png",
+    "—Pngtree—color piano abstract music butterfly_6593130.png",
+    "—Pngtree—illustration of butterfly and tone_7260593.png",
+    "Dj Clipart in Chiaroscuro Art Style Artwork_ Vector, PNG, 4K.jpg",
+    "download (1).jpg",
+    "download.jpg",
+    "Jamming Dj Clipart, Disc Jockey Images, 10 Watercolor Clip Art, Printable JPGs, Instant Download, Commercial Use, Paper craft.jpg",
+    "Love music.jpg",
+    "MindMorph.jpg",
+    "Speaker Music Neon Style, Speaker, Music, Neon PNG Transparent Image and Clipart for Free Download.jpg"
+  ];
   
   useEffect(() => {
     const fetchMusicData = async () => {
@@ -14,6 +32,8 @@ function Home() {
     fetchMusicData();
   }, []);
 
+
+
   const totalTracks = data.tracks?.length || 0;
   const totalPlaylists = data.playlists?.length || 0;
   const totalFavorites = data.tracks?.filter(track => track.isFavorite).length || 0;
@@ -25,29 +45,36 @@ function Home() {
 
      <div className="trackbtn">
         <div className="page-content3">
-          <div className="page-nav"><img 
+          <div className="page-nav" onClick={() => navigate('/')}><img 
           src="/dashboard.png"
-          alt="Profile"
+          alt="Dashboard"
           className="nav-img"
         /></div>
-      <div className="page-nav"><div className="page-nav"><img 
+      <div className="page-nav" onClick={() => navigate('/tracks')}><img 
           src="/music-track.png"
           alt="Track"
           className="nav-img"
-        /></div></div>
-      <div className="page-nav"><img 
+        /></div>
+      <div className="page-nav" onClick={() => navigate('/playlist')}><img 
           src="/playlist.png"
-          alt="Profile"
+          alt="Playlist"
           className="nav-img"
         /></div>
-        
-      <div className="page-nav"><p><img 
+      <div className="page-nav" onClick={() => navigate('/favorite')}><img 
           src="/favorite.png"
-          alt="Profile"
+          alt="Favorite"
           className="nav-img"
-        /></p></div>
+        /></div>
        </div>
      </div>
+      <div className="text-slider">
+        <div className="text-track">
+          <div className="text-slide">Welcome to MusicPro</div>
+          <div className="text-slide">Discover Amazing Music</div>
+          <div className="text-slide">Your Music Journey</div>
+          <div className="text-slide">Premium Audio Experience</div>
+        </div>
+      </div>
       <div className='dh'><h1 className="page-title">Dashboard</h1>
       
       <input className="page-content-inp1" type="text" placeholder=" Search"></input></div>
@@ -78,6 +105,21 @@ function Home() {
           <h1>Top Favorites</h1>
           <div>
             <strong>{topFavorites[0]?.title}</strong> - {topFavorites[0]?.artist}
+          </div>
+        </div>
+      </div>
+      
+      <div className="image-slider">
+        <div className="slider-wrapper">
+          <div className="slider-track">
+            {[...sliderImages, ...sliderImages, ...sliderImages].map((image, index) => (
+              <img 
+                key={index}
+                src={`/${image}`} 
+                alt="Music Art" 
+                className="slider-image"
+              />
+            ))}
           </div>
         </div>
       </div>

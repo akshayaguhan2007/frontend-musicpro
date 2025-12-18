@@ -5,10 +5,14 @@ import App from "./App";
 import reportWebVitals from "./reportWebVitals";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./Pages/Home";
-import About from "./Pages/About";
-import Search from "./Pages/Search";
-import Cart from "./Pages/Cart";
+import Tracks from "./Pages/Tracks";
+import Favorite from "./Pages/Favorite";
+import Playlist from "./Pages/Playlist";
 import Profile from "./Pages/Profile";
+import Login from "./Pages/login";
+import Register from "./Pages/Register";
+import AboutPg from "./Pages/about_pg";
+import Contact from "./Pages/Contact";
 // just to create url and on which url which page should displayed
 const routerVariables = createBrowserRouter([
   {
@@ -21,15 +25,27 @@ const routerVariables = createBrowserRouter([
       },
       {
         path: "/about",
-        element: <About></About>,
+        element: <Tracks></Tracks>,
+      },
+      {
+        path: "/tracks",
+        element: <Tracks></Tracks>,
       },
       {
         path: "/search",
-        element: <Search></Search>,
+        element: <Favorite></Favorite>,
+      },
+      {
+        path: "/favorite",
+        element: <Favorite></Favorite>,
       },
       {
         path: "/cart",
-        element: <Cart></Cart>,
+        element: <Playlist></Playlist>,
+      },
+      {
+        path: "/playlist",
+        element: <Playlist></Playlist>,
       },
       {
         path: "*",
@@ -38,6 +54,22 @@ const routerVariables = createBrowserRouter([
             {
         path: "/profile",
         element: <Profile></Profile>,
+      },
+      {
+        path: "/login",
+        element: <Login></Login>,
+      },
+      {
+        path: "/register",
+        element: <Register></Register>,
+      },
+      {
+        path: "/about_pg",
+        element: <AboutPg></AboutPg>,
+      },
+      {
+        path: "/contact",
+        element: <Contact></Contact>,
       }
     ],
   },
