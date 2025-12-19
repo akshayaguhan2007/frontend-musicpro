@@ -8,11 +8,13 @@ import Home from "./Pages/Home";
 import Tracks from "./Pages/Tracks";
 import Favorite from "./Pages/Favorite";
 import Playlist from "./Pages/Playlist";
+import PlaylistDetail from "./Pages/PlaylistDetail";
 import Profile from "./Pages/Profile";
 import Login from "./Pages/login";
 import Register from "./Pages/Register";
 import AboutPg from "./Pages/about_pg";
 import Contact from "./Pages/Contact";
+import ProtectedRoute from "./Components/ProtectedRoute";
 // just to create url and on which url which page should displayed
 const routerVariables = createBrowserRouter([
   {
@@ -21,7 +23,7 @@ const routerVariables = createBrowserRouter([
     children: [
       {
         path: "/",
-        element: <Home />,
+        element: <ProtectedRoute><Home /></ProtectedRoute>,
       },
       {
         path: "/about",
@@ -29,7 +31,7 @@ const routerVariables = createBrowserRouter([
       },
       {
         path: "/tracks",
-        element: <Tracks></Tracks>,
+        element: <ProtectedRoute><Tracks /></ProtectedRoute>,
       },
       {
         path: "/search",
@@ -37,7 +39,7 @@ const routerVariables = createBrowserRouter([
       },
       {
         path: "/favorite",
-        element: <Favorite></Favorite>,
+        element: <ProtectedRoute><Favorite /></ProtectedRoute>,
       },
       {
         path: "/cart",
@@ -45,7 +47,11 @@ const routerVariables = createBrowserRouter([
       },
       {
         path: "/playlist",
-        element: <Playlist></Playlist>,
+        element: <ProtectedRoute><Playlist /></ProtectedRoute>,
+      },
+      {
+        path: "/playlist/:id",
+        element: <ProtectedRoute><PlaylistDetail /></ProtectedRoute>,
       },
       {
         path: "*",
@@ -53,7 +59,7 @@ const routerVariables = createBrowserRouter([
       },
             {
         path: "/profile",
-        element: <Profile></Profile>,
+        element: <ProtectedRoute><Profile /></ProtectedRoute>,
       },
       {
         path: "/login",

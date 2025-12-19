@@ -1,0 +1,2 @@
+- [x] Edit src/Pages/login.js: Fix localStorage to store the correct user data.
+- [x] Edit src/Pages/Register.js: Fix localStorage and add confirm password validation.
